@@ -5,7 +5,7 @@
 `git clone https://github.com/m-audio91/CommonUtils commonutils`  
 دیگه نیازی به انجام مرحله 3 نخواهید داشت و کلی کارتون راحت میشه. همگی مخازن من هم در همان سطح پوشه یکسان یعنی در کنار هم کلون کنید.)  
 2. Free Pascal و Lazarus  
-خودتون رو به آخرین نسخه ای که در سفحه [آخرین ارائه بیت حساب](https://github.com/m-audio91/BitHesab/releases)   آمده بروز کنید. اگر مشکلی برای نسخه دقیق دارید از برنامه زیر کمک بگیرید  
+خودتون رو به آخرین نسخه ای که در صفحه [آخرین ارائه بیت حساب](https://github.com/m-audio91/BitHesab/releases)   آمده بروز کنید. اگر مشکلی برای رفتن نسخه دقیق دارید از برنامه عالی زیر کمک بگیرید  
 [fpcupdeluxe](https://github.com/newpascal/fpcupdeluxe).  
 
 ##  Compilation guide for programers

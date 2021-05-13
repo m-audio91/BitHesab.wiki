@@ -7,6 +7,17 @@
 2. Free Pascal و Lazarus  
 خودتون رو به آخرین نسخه ای که در صفحه [آخرین ارائه بیت حساب](https://github.com/m-audio91/BitHesab/releases)   آمده بروز کنید. اگر مشکلی برای رفتن نسخه دقیق دارید از برنامه عالی زیر کمک بگیرید  
 [fpcupdeluxe](https://github.com/newpascal/fpcupdeluxe).  
+3. پروژ برنامه را باز کنید  
+bithesabgui.lpi یا bithesab.lpi  
+برای نسخه های کنسولی و گرافیکی. برای هر حالت بیلد یا همون  
+ Build mode  
+به مسیر زیر رفته و آدرس مخزن  
+CommonUtils  
+را اضافه کنید:
+`project > project options > compiler options > paths > Other unit files`  
+مجددا توجه کنید که راه حل انجام ندادن این مرحله در توضیحات مرحله 1 گفته شد.  
+4. کامپایل و اجرا کنید
+5. مشکلی بود؟ در اینجا گزارش کنید [here](https://github.com/m-audio91/BitHesab/issues)
 
 ##  Compilation guide for programers
 1. clone this repository plus [CommonUtils](https://github.com/m-audio91/CommonUtils) repository. (note: if you clone all of my repo's with lowercase name  

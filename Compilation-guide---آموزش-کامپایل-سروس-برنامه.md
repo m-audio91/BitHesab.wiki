@@ -1,5 +1,5 @@
 ##  آموزش کامپایل سورس بیت حساب برای برنامه نویسان
-1. [این](https://github.com/m-audio91/CommonUtils) مخزن و  
+1. [این](https://github.com/m-audio91/CommonUtils) مخزن و مخزن  
 [CommonUtils](https://github.com/m-audio91/CommonUtils)  
 رو روی سیستم خودتون کلون کنید. (توجه: اگه موقع کلون کردن نام محل ذخیره کلون رو سیستمتون رو بصورت حروف کوچک وارد کنید یعنی به اینصورت  
 `git clone https://github.com/m-audio91/CommonUtils commonutils`  

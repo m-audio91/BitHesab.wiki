@@ -1,14 +1,12 @@
-<p direction=rtl>
 ##  آموزش کامپایل سورس بیت حساب برای برنامه نویسان
 1. این مخزن و  
 [CommonUtils](https://github.com/m-audio91/CommonUtils)  
-رو روی سیستم خودتون کلون کنید. (توجه: اگه موقع کلون کردن نام محل کلون مخزن روی سیستمتون رو بصورت حروف کوچک وارد کنید به اینصورت  
+رو روی سیستم خودتون کلون کنید. (توجه: اگه موقع کلون کردن نام محل ذخیره کلون رو سیستمتون رو بصورت حروف کوچک وارد کنید یعنی به اینصورت  
 `(git clone https://github.com/m-audio91/CommonUtils commonutils)`  
 دیگه نیازی به انجام مرحله 3 نخواهید داشت و کلی کارتون راحت میشه. همگی مخازن هم در همان سطح پوشه یکسان یعنی در کنار هم کلون کنید.)  
 2. Free Pascal و Lazarus  
 خودتون رو به آخرین نسخه ای که در سفحه [آخرین ارائه بیت حساب](https://github.com/m-audio91/BitHesab/releases)   آمده بروز کنید. اگر مشکلی برای نسخه دقیق دارید از برنامه زیر کمک بگیرید  
 [fpcupdeluxe](https://github.com/newpascal/fpcupdeluxe).  
-</p>
 
 ##  Compilation guide for programers
 1. clone this repository plus [CommonUtils](https://github.com/m-audio91/CommonUtils) repository. (note: if you clone all of my repo's with lowercase name e.g. `(git clone https://github.com/m-audio91/CommonUtils commonutils)` then you won't have to do step 3 because the path names in my projects are already in lowercase and are relative path's, in fact I recommend you to do this)

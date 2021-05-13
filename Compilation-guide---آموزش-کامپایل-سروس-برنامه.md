@@ -1,5 +1,5 @@
 ##  آموزش کامپایل سورس بیت حساب برای برنامه نویسان
-1. این مخزن و  
+1. [این](https://github.com/m-audio91/CommonUtils) مخزن و  
 [CommonUtils](https://github.com/m-audio91/CommonUtils)  
 رو روی سیستم خودتون کلون کنید. (توجه: اگه موقع کلون کردن نام محل ذخیره کلون رو سیستمتون رو بصورت حروف کوچک وارد کنید یعنی به اینصورت  
 `git clone https://github.com/m-audio91/CommonUtils commonutils`  
@@ -17,7 +17,7 @@ CommonUtils
 `project > project options > compiler options > paths > Other unit files`  
 مجددا توجه کنید که راه حل انجام ندادن این مرحله در توضیحات مرحله 1 گفته شد.  
 4. کامپایل و اجرا کنید
-5. مشکلی بود؟ در اینجا گزارش کنید [here](https://github.com/m-audio91/BitHesab/issues)
+5. مشکلی بود؟ در [اینجا](https://github.com/m-audio91/BitHesab/issues) گزارش کنید 
 
 ##  Compilation guide for programers
 1. clone this repository plus [CommonUtils](https://github.com/m-audio91/CommonUtils) repository. (note: if you clone all of my repo's with lowercase name  
